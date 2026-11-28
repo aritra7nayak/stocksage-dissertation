@@ -121,3 +121,4 @@ mobile/web/tests/parity/*.json
 !/reports/gate_*.md
 !/reports/gate_*.json
 !/reports/assistant_smoke_*.json
+!/reports/assistant_data_stats.json

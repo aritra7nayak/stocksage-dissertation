@@ -10,3 +10,9 @@ train:
 models:
   finbert: ProsusAI/finbert
   deberta: microsoft/deberta-v3-base
+# Assistant training data (Module D, step 5): research/assistant_data.py build
+assistant_data:
+  seed: 7
+  train_frac: 0.8
+  dev_frac: 0.1
+  failure_rate: 0.12   # share of stocks that also get a tool-failure example ("don't guess")

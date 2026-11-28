@@ -50,8 +50,37 @@ def _now() -> str:
 
 
 # ── Symbol resolution ──────────────────────────────────────────────────────
+ALIASES = {  # everyday names that do not appear in the ticker or the registered company name
+    "SBI": "SBIN.NS", "STATEBANK": "SBIN.NS", "L&T": "LT.NS", "LARSEN": "LT.NS", "AIRTEL": "BHARTIARTL.NS",
+    "HUL": "HINDUNILVR.NS", "M&M": "M&M.NS", "MAHINDRA": "M&M.NS", "KOTAK": "KOTAKBANK.NS", "INFY": "INFY.NS",
+    "RIL": "RELIANCE.NS", "BAJAJFINANCE": "BAJFINANCE.NS", "BAJAJFINSERV": "BAJAJFINSV.NS", "ASIANPAINT": "ASIANPAINT.NS",
+    "MARUTISUZUKI": "MARUTI.NS", "SUNPHARMA": "SUNPHARMA.NS", "DMART": "DMART.NS", "PAYTM": "PAYTM.NS",
+}
+
+
+def match_rank(query: str, symbol: str, name: str | None) -> int:
+    """0 exact ticker, 1 exact name, 2 name starts with the query, 3 ticker starts with it, 4 contains it."""
+    q, qs = query.strip().lower(), query.strip().upper().replace(" ", "")
+    s, n = symbol.removesuffix(".NS").upper(), (name or "").lower()
+    for suffix in (" limited", " ltd", " ltd."):
+        n = n.removesuffix(suffix)
+    if s == qs:
+        return 0
+    if n == q:
+        return 1
+    if n.startswith(q):
+        return 2
+    if s.startswith(qs):
+        return 3
+    return 4
+
+
 async def resolve_symbol(ctx: Ctx, query: str) -> dict:
-    """Company name or ticker -> NSE symbol. Indices pass through."""
+    """Company name or ticker -> NSE symbol. Indices pass through.
+
+    The best match wins (exact ticker, then exact name, then prefix). A name that
+    fits several companies equally well ("Tata", "HDFC", "Adani") comes back as
+    ambiguous with the candidates, so the assistant asks instead of guessing."""
     q = (query or "").strip()
     if not q:
         return {"error": "empty company name or symbol"}
@@ -60,14 +89,25 @@ async def resolve_symbol(ctx: Ctx, query: str) -> dict:
         return {"symbol": up, "kind": "index"}
     if up.endswith(".NS"):
         return {"symbol": up, "kind": "stock"}
-    from app.deepdive_router import search_stocks
-    res = (await search_stocks(q, ctx.db)).get("results", [])
-    if not res:
+    if up in ALIASES:
+        return {"symbol": ALIASES[up], "kind": "stock"}
+    from app.db.models import StockUniverse
+    like = f"%{q}%"
+    rows = (await ctx.db.execute(select(StockUniverse.symbol, StockUniverse.company_name)
+                                 .where(StockUniverse.is_active.is_(True))
+                                 .where(StockUniverse.symbol.ilike(f"%{up}%") | StockUniverse.company_name.ilike(like))
+                                 )).all()
+    if not rows:
         # A bare ticker the search does not know (e.g. not in the universe yet)
         return {"symbol": f"{up}.NS", "kind": "stock", "note": "not found by name; assumed NSE ticker"}
-    best = res[0]
-    return {"symbol": best["symbol"], "name": best.get("name"), "kind": "stock",
-            "other_matches": [r["symbol"] for r in res[1:4]]}
+    ranked = sorted(((match_rank(q, s, n), len(n or ""), s, n) for s, n in rows))
+    best_rank = ranked[0][0]
+    tied = [r for r in ranked if r[0] == best_rank]
+    if best_rank >= 2 and len(tied) > 1:
+        return {"error": f"'{q}' matches several companies; ask which one",
+                "candidates": [{"symbol": s, "name": n} for _, _, s, n in tied[:6]]}
+    _, _, sym, name = ranked[0]
+    return {"symbol": sym, "name": name, "kind": "stock"}
 
 
 async def _sym(ctx: Ctx, query: str) -> tuple[str | None, dict]:

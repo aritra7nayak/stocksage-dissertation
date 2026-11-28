@@ -40,3 +40,18 @@ def test_call_validates_instead_of_raising():
     assert run(tools.call(ctx, "my_portfolio", {}))["error"] == "not signed in"
     # unexpected arguments from the model are dropped, indices resolve without the database
     assert run(tools.call(ctx, "resolve_symbol", {"query": "nifty", "junk": 1})) == {"symbol": "NIFTY", "kind": "index"}
+
+
+def test_match_rank_prefers_exact_ticker_then_exact_name():
+    assert tools.match_rank("TCS", "TCS.NS", "Tata Consultancy Services") == 0
+    assert tools.match_rank("Tata Steel", "TATASTEEL.NS", "Tata Steel Limited") == 0   # ticker without the space
+    assert tools.match_rank("Asian Paints", "ASIANPAINT.NS", "Asian Paints Limited") == 1
+    assert tools.match_rank("Tata", "TATASTEEL.NS", "Tata Steel") == 2
+    assert tools.match_rank("HDFC", "HDFCBANK.NS", "HDFC Bank") == 2
+    assert tools.match_rank("bank", "HDFCBANK.NS", "HDFC Bank") == 4
+
+
+def test_everyday_aliases_resolve_without_db():
+    run = asyncio.run
+    assert run(tools.resolve_symbol(tools.Ctx(db=None), "SBI")) == {"symbol": "SBIN.NS", "kind": "stock"}
+    assert run(tools.resolve_symbol(tools.Ctx(db=None), "l&t"))["symbol"] == "LT.NS"

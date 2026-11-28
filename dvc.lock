@@ -129,3 +129,40 @@ stages:
       hash: md5
       md5: f0dc413b62b8eedec82bcaa5ea27a2e6
       size: 657
+  build_assistant_data:
+    cmd: python -m research.assistant_data build
+    deps:
+    - path: backend/app/assistant/agent.py
+      hash: md5
+      md5: af1621dbf4c859bd87c5ce4943a60caa
+      size: 6269
+    - path: backend/app/assistant/tools.py
+      hash: md5
+      md5: 4199e23021da53cc1da461149095098e
+      size: 20966
+    - path: data/assistant/snapshots
+      hash: md5
+      md5: cf6e851f4e4f97cf1b569a062b5e5299.dir
+      size: 911178
+      nfiles: 1
+    - path: research/assistant_data.py
+      hash: md5
+      md5: e3fbb1e4af4369e635d3d004d5bca1d4
+      size: 60701
+    params:
+      params.yaml:
+        assistant_data:
+          seed: 7
+          train_frac: 0.8
+          dev_frac: 0.1
+          failure_rate: 0.12
+    outs:
+    - path: data/assistant/sft
+      hash: md5
+      md5: 49cfaf35cd5b629de75b71920c29642c.dir
+      size: 4956201
+      nfiles: 4
+    - path: reports/assistant_data_stats.json
+      hash: md5
+      md5: 6fd2cbd64f08403d0e969642c009543f
+      size: 2716

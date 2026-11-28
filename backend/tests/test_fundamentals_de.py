@@ -18,3 +18,8 @@ def test_debt_light_companies_are_not_called_indebted(monkeypatch):
 
 def test_heavy_debt_still_flagged():
     assert "dangerous" in fm._score_de(fm.de_ratio(250.0))[1]
+
+
+def test_dividend_yield_is_already_a_percentage():
+    assert "0.3%: token payout" in fm._score_dividend(0.31)[1]        # Titan, not 31%
+    assert "meaningful income" in fm._score_dividend(5.64)[1]          # ITC

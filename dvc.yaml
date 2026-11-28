@@ -69,3 +69,20 @@ stages:
     outs:
       - reports/eval_test.md:
           cache: false
+
+  build_assistant_data:
+    # Snapshots of real tool results are inputs (dvc add data/assistant/snapshots);
+    # take more with `python -m research.assistant_data snapshot --tag <date>`.
+    cmd: python -m research.assistant_data build
+    deps:
+      - data/assistant/snapshots
+      - research/assistant_data.py
+      - backend/app/assistant/agent.py
+      - backend/app/assistant/tools.py
+    params:
+      - assistant_data
+    outs:
+      - data/assistant/sft
+    metrics:
+      - reports/assistant_data_stats.json:
+          cache: false

@@ -118,7 +118,9 @@ def _score_margin(m: float | None) -> tuple[float, str]:
 def _score_dividend(d: float | None) -> tuple[float, str]:
     if d is None or d == 0:
         return 5.0, "No dividend — neutral (growth stocks reinvest)"
-    pct = d * 100 if d < 1 else d
+    # Yahoo's dividendYield is already a percentage (Titan 0.31 means 0.31%). The old
+    # rule multiplied values below 1 by 100 and called Titan's 0.31% a 31% yield.
+    pct = d
     if pct > 2:
         return 9.0, f"Dividend yield {pct:.1f}%: meaningful income"
     return 7.0, f"Dividend yield {pct:.1f}%: token payout"
