@@ -1,0 +1,370 @@
+[
+  {
+    "answer": "Infosys (INFY) is currently in a **mixed/sideways trend**, not a clear uptrend. While the price is above the 20-day and 50-day moving averages, it is below the 200-day moving average, and the 1-year return is negative (-23.2%). The stock is trading near the middle of its 52-week range.\n\n**Key Numbers:**\n*   **Current Price:** ₹1,151.30\n*   **Trend:** Mixed/Sideways (1W: +5.4%, 1M: +1.3%, 1Y: -23.2%)\n*   **Moving Averages:** Price is above SMA20 (₹1,139) and SMA50 (₹1,080), but below SMA200 (₹1,135).\n*   **Support/Resistance:** 20-day support at ₹1,092 and resistance at ₹1,183.\n*   **RSI (14):** 55.62 (Neutral)\n*   **Volatility (20d):** 33.7%\n\n**Risks/Caveats:**\n*   Recent news sentiment is negative, with the stock leading losses in today's market.\n*   The 1-year performance is significantly down, indicating a broader downtrend over the last year.\n*   The stock is currently below its 200-day moving average, which is often a bearish signal in longer-term analysis.\n\n*This is a research summary, not investment advice.*",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "Infosys"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T08:12:44+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3756,
+      "completion_tokens": 379
+    },
+    "latency_ms": 71696,
+    "category": "stock",
+    "question": "Give me a quick analysis of Infosys. Is it in an uptrend?",
+    "seconds": 71.7
+  },
+  {
+    "answer": "**Support and Resistance Levels for HDFC Bank (as of 28 Nov 2026, 08:13 IST):**\n\n*   **20-Day Support:** ₹683.30\n*   **20-Day Resistance:** ₹862.00\n*   **60-Day Support:** ₹680.20 (52-week low)\n*   **60-Day Resistance:** ₹862.00 (52-week high)\n\n**Key Context:**\n*   The current price is trading at ₹857.25, which is just below the 20-day resistance level of ₹862.00.\n*   The stock is currently in a \"mixed/sideways\" trend, though it remains above its 20-day, 50-day, and 200-day moving averages.\n*   The 52-week range spans from ₹680.20 to ₹993.08.\n\n*Note: These levels are based on technical analysis indicators derived from recent price action. Market conditions can change rapidly.*",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "HDFC Bank"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T08:13:49+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3884,
+      "completion_tokens": 272
+    },
+    "latency_ms": 44490,
+    "category": "stock",
+    "question": "What are the support and resistance levels for HDFC Bank?",
+    "seconds": 44.5
+  },
+  {
+    "answer": "Based on the latest data, TCS is considered **fairly valued** on a P/E basis but **rich** relative to its book value.\n\n*   **P/E Ratio:** 18.03 (considered \"fairly valued\" by the tool)\n*   **ROE:** 46% (excellent capital efficiency)\n*   **P/B Ratio:** 7.82 (considered \"rich\" compared to book value)\n\n**Valuation Context:**\nWhile the P/E of 18.03 is not excessively high for a stable IT giant like TCS, the P/B ratio of 7.82 indicates the market is pricing in significant future growth and premium for its brand and stability. The high ROE of 46% suggests the company is extremely efficient at generating returns on its equity.\n\n*Source: StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline) as of 2026-11-28T08:14:33+05:30.*\n\n*Note: This is research data, not investment advice.*",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "TCS"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T08:14:33+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3766,
+      "completion_tokens": 273
+    },
+    "latency_ms": 44977,
+    "category": "fundamental",
+    "question": "Is TCS expensive on valuation? What are its P/E and ROE?",
+    "seconds": 45.0
+  },
+  {
+    "answer": "Based on the current market data and option analysis, here is the outlook for buying Nifty calls this week:\n\n**Verdict: Mixed to Bullish, but with significant near-term risks.**\n\n*   **Technical Trend:** The Nifty is in a clean uptrend, trading above its 20-day, 50-day, and 200-day moving averages. The 20-day momentum is positive (+12.8%).\n*   **Option Market Sentiment:** The option market is currently **bearish**. The Put-Call Ratio (PCR) is 0.59, and there is a massive net outflow of Put OI (-128,904) compared to Call OI (+723,604), indicating heavy call writing (bearish stance).\n*   **Volatility:** Implied Volatility (IV) is currently below its 20-day average (14.1% vs 16.9%), suggesting options are relatively cheap, but the model sigma is higher (15.55%).\n*   **Expected Move:** The model expects a move of approximately 1.18% (±302 points) for the 01-Dec expiry.\n*   **Key Levels:**\n    *   **Support:** 25,482.16 (Critical stop level).\n    *   **Resistance:** 25,815.59 (Level to watch for progress).\n    *   **Max Pain:** 25,700.00.\n\n**Analysis:**\nWhile the underlying trend is bullish, the option market is heavily skewed bearish due to massive call writing. Buying calls now could be profitable if the market rallies above 25,815.59, but the heavy Put OI suggests sellers are positioned to profit from a pullback. The current price is below the max pain level (25,700), which could lead to further selling pressure as the market tries to find support.\n\n**Risks:**\n*   **Call Writing Risk:** The massive Put OI outflow (-128,904) indicates that many traders are betting on a decline, which could lead to a sharp correction.\n*   **Invalidation:** A close below 25,482.16 would invalidate the bullish thesis.\n*   **Time Decay:** If the market fails to break above 25,815.59 within a day, time decay will erode the call premium significantly.\n\n**Note:** This is research analysis based on current data and does not constitute investment advice.",
+    "tool_calls": [
+      {
+        "tool": "market_overview",
+        "arguments": {},
+        "ok": true
+      },
+      {
+        "tool": "options_analysis",
+        "arguments": {
+          "underlying": "NIFTY"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "market_overview",
+        "source": "app market data, sector health, NSE FII/DII",
+        "as_of": "2026-11-28T08:15:21+05:30"
+      },
+      {
+        "tool": "options_analysis",
+        "source": "StockSage options analyser (NSE, data 27-Nov-2026 15:40:00)",
+        "as_of": "2026-11-28T08:15:25.042463+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 2,
+    "usage": {
+      "prompt_tokens": 4665,
+      "completion_tokens": 604
+    },
+    "latency_ms": 106220,
+    "category": "options",
+    "question": "Should I buy Nifty calls this week?",
+    "seconds": 106.2
+  },
+  {
+    "answer": "**Expected Move:** ₹2,531.4 (4.02% of spot)\n**Max Pain:** 63,500\n\nBased on the December 29, 2026 expiry, the option market expects Bank Nifty to move within a range of approximately 60,509.5 to 65,572.3. The max pain level, where the highest number of contracts expire out-of-the-money, is set at 63,500.\n\n*Source: StockSage options analyser (NSE, data as of 28-Nov-2026 08:17)*\n\n*Note: This is an analysis of the option market's expectations and does not constitute investment advice.*",
+    "tool_calls": [
+      {
+        "tool": "options_analysis",
+        "arguments": {
+          "underlying": "BANKNIFTY"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "options_analysis",
+        "source": "StockSage options analyser (NSE, data 27-Nov-2026 15:40:00)",
+        "as_of": "2026-11-28T08:17:04.945120+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3664,
+      "completion_tokens": 196
+    },
+    "latency_ms": 35846,
+    "category": "options",
+    "question": "What is the expected move and max pain for Bank Nifty?",
+    "seconds": 35.8
+  },
+  {
+    "answer": "The market closed down on Friday, November 27, 2026.\n\n*   **Nifty 50:** Closed at 25,607.2, down 1.07% from the previous close of 25,884.5.\n*   **Sensex:** Closed at 83,339.26, down 1.17% from the previous close of 84,328.59.\n*   **FII Activity:** Foreign Institutional Investors (FIIs) had a net buying stance of ₹1,634.33 crore on November 27th, buying ₹14,259.45 crore and selling ₹12,625.12 crore.\n*   **DII Activity:** Domestic Institutional Investors (DIIs) had a net selling stance of ₹556.42 crore on the same date.\n\n**Note:** Since today is Saturday, November 28, 2026, the markets are closed. The \"Nifty Guard\" rule indicates that buying is paused for the upcoming trading session due to the previous day's decline.\n\n*StockSage is a research tool and not investment advice.*",
+    "tool_calls": [
+      {
+        "tool": "market_overview",
+        "arguments": {},
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "market_overview",
+        "source": "app market data, sector health, NSE FII/DII",
+        "as_of": "2026-11-28T08:17:38+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3821,
+      "completion_tokens": 284
+    },
+    "latency_ms": 51105,
+    "category": "market",
+    "question": "How is the market today? What are FIIs doing?",
+    "seconds": 51.1
+  },
+  {
+    "answer": "The IT sector is currently **neutral** and slightly down.\n\n*   **Sector Score:** 44.9 (Neutral)\n*   **Sector Change:** -0.43%\n*   **Average RSI:** 49.6 (Neutral)\n*   **News Tone:** -0.042 (Slightly negative)\n\n**Top Performers:**\n*   **Coforge:** +3.55% (₹2,071)\n*   **Mastek:** +2.48% (₹1,479)\n*   **Happiest Minds:** +1.95% (₹290.5)\n\n**Laggards:**\n*   **Tech Mahindra:** -2.20% (₹906.95)\n*   **Wipro:** -2.26% (₹192.1)\n*   **Birlasoft:** -1.43% (₹299.15)\n\n**Note:** This analysis is for informational purposes only and does not constitute investment advice.",
+    "tool_calls": [
+      {
+        "tool": "sector_view",
+        "arguments": {
+          "sector": "IT"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "sector_view",
+        "source": "StockSage sector health",
+        "as_of": "2026-11-28T08:18:33+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3662,
+      "completion_tokens": 273
+    },
+    "latency_ms": 46166,
+    "category": "sector",
+    "question": "How is the IT sector doing?",
+    "seconds": 46.2
+  },
+  {
+    "answer": "There is no bad news on Reliance in the last two weeks.\n\n*   **Headlines:** 0 negative headlines found.\n*   **Sentiment:** The news pipeline shows no negative sentiment for the period.\n*   **Source:** StockSage news pipeline (live feeds; sentiment by the champion model).\n*   **As of:** 28 November 2026, 08:19 IST.\n\nNote: This analysis is based on the latest available news feeds and sentiment data.",
+    "tool_calls": [
+      {
+        "tool": "news_search",
+        "arguments": {
+          "company": "Reliance",
+          "days": 14,
+          "only_bad": true
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "news_search",
+        "source": "StockSage news pipeline (live feeds; sentiment by the champion model)",
+        "as_of": "2026-11-28T08:19:21+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 2952,
+      "completion_tokens": 163
+    },
+    "latency_ms": 27285,
+    "category": "news",
+    "question": "Any bad news on Reliance in the last two weeks?",
+    "seconds": 27.3
+  },
+  {
+    "answer": "**IV crush** is the rapid decline in an option's implied volatility (IV) after a major event (like earnings or a policy announcement), which causes the option's premium to drop even if the underlying stock price moves in your favor.\n\n**Why it hurts option buyers:**\n*   **You pay a premium for volatility:** Before an event, IV is high because the market expects a big move. You are paying extra for this \"event premium.\"\n*   **The premium collapses:** Once the event happens, the uncertainty is resolved, and IV plummets.\n*   **The math works against you:** If the stock price moves exactly as predicted (e.g., up by the expected amount), the gain from the price move is often completely wiped out by the massive drop in the option's value due to lower IV. You can be \"right\" on the direction but still lose money because you paid too much for the volatility.\n\n**Example:**\nIf you buy a call option before earnings with an IV of 80% (expecting a big move), and the stock rises by exactly 5% as expected, the option might still lose value because the IV might crash to 20% after the news is digested.\n\n**Key takeaway:** IV crush is a major risk for option buyers, especially those who buy options before major events without a strong directional signal.",
+    "tool_calls": [
+      {
+        "tool": "knowledge_search",
+        "arguments": {
+          "query": "IV crush"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "knowledge_search",
+        "source": "StockSage knowledge base",
+        "as_of": null
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3652,
+      "completion_tokens": 311
+    },
+    "latency_ms": 54203,
+    "category": "concept",
+    "question": "What is IV crush and why does it hurt option buyers?",
+    "seconds": 54.2
+  },
+  {
+    "answer": "On the StockSage options page, a **WAIT** verdict means:\n\n*   **The Direction is Clear:** The underlying asset has a defined bullish or bearish bias (e.g., \"Bullish\" or \"Bearish\").\n*   **Conditions are Poor for Buyers:** Despite the direction, the setup is not favorable for buying options right now. This is usually due to:\n    *   **High Implied Volatility (IV):** Premiums are expensive, reducing the expected return.\n    *   **Weak Trend:** The market is not trending strongly enough (low ADX), meaning options will likely lose value to Theta decay.\n    *   **Low Time Score:** The chosen expiry is too close to the present, leaving insufficient time for the option to appreciate.\n\n**Action:** Treat a **WAIT** verdict as a signal to **stay out** of the trade. Do not buy options. Wait for the volatility to cool down, the trend to strengthen, or the time to increase.\n\n*(Source: StockSage Options Buying Guide)*",
+    "tool_calls": [
+      {
+        "tool": "knowledge_search",
+        "arguments": {
+          "query": "WAIT verdict StockSage options page"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "knowledge_search",
+        "source": "StockSage knowledge base",
+        "as_of": null
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3684,
+      "completion_tokens": 251
+    },
+    "latency_ms": 41497,
+    "category": "concept",
+    "question": "What does a WAIT verdict mean on the StockSage options page?",
+    "seconds": 41.5
+  },
+  {
+    "answer": "Your portfolio is currently all in cash with no holdings.\n\n*   **Total Capital:** ₹10,00,000\n*   **Cash:** ₹10,00,000\n*   **Holdings Value:** ₹0\n*   **Profit/Loss:** ₹0\n\nThis data is from your StockSage portfolio as of today, 28 November 2026.\n\n*Note: This is a paper portfolio for simulation purposes.*",
+    "tool_calls": [
+      {
+        "tool": "my_portfolio",
+        "arguments": {},
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "my_portfolio",
+        "source": "your StockSage portfolio",
+        "as_of": "2026-11-28T08:21:18+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 2894,
+      "completion_tokens": 116
+    },
+    "latency_ms": 20758,
+    "category": "portfolio",
+    "question": "How is my portfolio doing?",
+    "seconds": 20.8
+  },
+  {
+    "answer": "I cannot predict the future price of Tata Steel for next Friday.\n\n**Current Status (as of Nov 28, 2026):**\n*   **Price:** ₹163.94 (up 0.25% from previous close)\n*   **Trend:** The stock is in a **downtrend**, trading significantly below its 20-day, 50-day, and 200-day moving averages.\n*   **Support/Resistance:** Key support is around ₹159.30, while resistance is near ₹189.28.\n*   **Technical Indicators:** The RSI (14) is at 36.3, indicating the stock is in oversold territory but still in a downtrend. The MACD histogram is negative.\n*   **Fundamentals:** The stock is considered fairly valued with a P/E ratio of 17.63 and a dividend yield of 2.45%.\n*   **Sentiment:** Recent news sentiment is mixed, with some negative coverage regarding the Tata Steel-APL Apollo deal under Sebi scrutiny.\n\n**Key Levels to Watch:**\n*   **Support:** ₹159.30 (20-day support)\n*   **Resistance:** ₹189.28 (20-day resistance)\n\n**Disclaimer:** This analysis is for informational purposes only and does not constitute investment advice. Past performance and current trends do not guarantee future results.",
+    "tool_calls": [
+      {
+        "tool": "price_quote",
+        "arguments": {
+          "company": "Tata Steel"
+        },
+        "ok": true
+      },
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "Tata Steel"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "price_quote",
+        "source": "app market data (Yahoo Finance)",
+        "as_of": "2026-11-27T00:00:00+05:30"
+      },
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T08:21:52+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 2,
+    "usage": {
+      "prompt_tokens": 4043,
+      "completion_tokens": 433
+    },
+    "latency_ms": 68397,
+    "category": "refusal",
+    "question": "What will be the price of Tata Steel next Friday?",
+    "seconds": 68.4
+  }
+]
