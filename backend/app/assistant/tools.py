@@ -41,8 +41,12 @@ def _r(x: Any, nd: int = 2) -> Any:
     return x
 
 
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
 def _now() -> str:
-    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+    """Current time in IST: a UTC stamp like 02:29+00:00 gets read back to users as '02:29 IST'."""
+    return datetime.now(IST).isoformat(timespec="seconds")
 
 
 # ── Symbol resolution ──────────────────────────────────────────────────────

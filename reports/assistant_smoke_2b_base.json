@@ -1,0 +1,380 @@
+[
+  {
+    "answer": "**Quick Analysis: Infosys (INFY.NS)**\n\n**Is it in an uptrend?**\nNo, the stock is currently in a **mixed/sideways** trend. While it is trading above its 20-day and 50-day moving averages, the overall momentum is weak.\n\n**Key Numbers & Trends:**\n*   **Current Price:** ₹1,183.00\n*   **1-Year Return:** -21.1% (Significant decline)\n*   **Recent Performance:**\n    *   1 Week: +6.7%\n    *   1 Month: +3.8%\n    *   3 Months: +7.1%\n    *   6 Months: +5.8%\n*   **Moving Averages:** It is trading above the 20-day, 50-day, and 200-day Simple Moving Averages (SMA), which is a bullish signal, but the 50-day SMA is currently rising, indicating a potential shift upward.\n*   **Support/Resistance:**\n    *   **Support:** ₹1,091.90 (20-day) & ₹969.78 (60-day)\n    *   **Resistance:** ₹1,183.00 (20-day) & ₹1,183.00 (60-day)\n*   **Volatility:** High (Annualized Volatility: 34.6%)\n\n**Fundamentals:**\n*   **P/E Ratio:** 15.33 (Fairly valued)\n*   **ROE:** 30% (Excellent capital efficiency)\n*   **Debt-to-Equity:** 8.57 (Dangerous debt load)\n\n**App Recommendation:** HOLD\n\n**Recent News Context:**\nThe stock has faced negative sentiment recently, with headlines noting a broader market drop where Infosys was a loser in the Sensex.\n\n**Source:** StockSage analysis (Yahoo Finance prices/fundamentals as of 2026-11-28)",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "Infosys"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T02:27:30+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3754,
+      "completion_tokens": 481
+    },
+    "latency_ms": 33414,
+    "category": "stock",
+    "question": "Give me a quick analysis of Infosys. Is it in an uptrend?",
+    "seconds": 33.4
+  },
+  {
+    "answer": "Based on the latest data from StockSage (as of November 28, 2026), here are the support and resistance levels for HDFC Bank (NSE: HDFCBANK.NS).\n\n**Key Levels:**\n*   **Support (20-day):** ₹683.30\n*   **Resistance (20-day):** ₹862.00\n*   **Support (60-day):** ₹680.20\n*   **Resistance (60-day):** ₹862.00\n\n**Additional Context:**\n*   **Current Price:** ₹862.00 (This level is currently acting as a resistance zone).\n*   **52-Week Range:** The stock has traded between a low of ₹680.20 and a high of ₹993.08 over the past year.\n*   **Trend:** The stock is currently in a \"mixed/sideways\" trend, with the price hovering near its 20-day moving average (₹781.31) and the 50-day moving average (₹740.92).\n*   **Volatility:** The stock shows moderate volatility with an annualized volatility of 28.1% over the 20-day period.\n\n*Note: These levels are derived from technical indicators and are subject to change based on market conditions.*",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "HDFC Bank"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T02:27:56+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3884,
+      "completion_tokens": 333
+    },
+    "latency_ms": 18783,
+    "category": "stock",
+    "question": "What are the support and resistance levels for HDFC Bank?",
+    "seconds": 18.8
+  },
+  {
+    "answer": "Based on the latest data (as of November 28, 2026), **TCS is not considered expensive on valuation**. Here is the breakdown:\n\n*   **P/E Ratio:** 18.03\n    *   *Analysis:* This is generally considered **fairly valued** compared to the broader IT sector, which often trades at higher multiples.\n*   **ROE (Return on Equity):** 46%\n    *   *Analysis:* This is an **excellent** figure, indicating the company is generating very high returns on its shareholders' capital.\n\n**Key Context:**\n*   **Price Position:** The stock is currently trading at ₹2,640.30, which is slightly above its 20-day moving average (₹2,459.83) and above its 50-day moving average (₹2,314.34), suggesting a slight bullish momentum, though the 6-month trend is mixed.\n*   **Volatility:** The stock has experienced significant volatility over the past 52 weeks, ranging from a low of ₹1,961.36 to a high of ₹3,187.34.\n*   **Fundamental Concern:** While the valuation is fair, the Debt-to-Equity ratio of 9.83 is noted as a \"dangerous debt load,\" which is a negative factor despite the high ROE.\n\n**Recommendation:** The stock has a composite score of 0.559, leaning slightly towards a \"HOLD\" recommendation due to the mixed technicals and negative sentiment.\n\n*Source: StockSage deep-dive (Yahoo Finance prices/fundamentals)*",
+    "tool_calls": [
+      {
+        "tool": "stock_overview",
+        "arguments": {
+          "company": "TCS"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "stock_overview",
+        "source": "StockSage deep-dive (Yahoo Finance prices/fundamentals, app indicators, news pipeline)",
+        "as_of": "2026-11-28T02:28:15+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3772,
+      "completion_tokens": 393
+    },
+    "latency_ms": 21831,
+    "category": "fundamental",
+    "question": "Is TCS expensive on valuation? What are its P/E and ROE?",
+    "seconds": 21.8
+  },
+  {
+    "answer": "**Short Answer:**\n**Yes, buying NIFTY calls this week is a reasonable strategy**, but it comes with significant risks. The current market data suggests a bullish trend, but the call writing volume is high, which is a bearish signal.\n\n**Key Analysis (as of Nov 28, 2026):**\n\n*   **Trend:** NIFTY is trading at **₹25,884.50**, up **0.25%** from yesterday's close. It is trading above its 20-day and 50-day moving averages, indicating a clean uptrend.\n*   **Volatility:** The IV (Implied Volatility) is at **14.1%**, which is relatively low. This suggests the market expects lower price movement, but it also means the premium for options is cheap.\n*   **Call Writing Pressure:** This is the most critical factor. There is a massive imbalance in options contracts:\n    *   **Put Options (Bearish):** 128,904 contracts\n    *   **Call Options (Bullish):** 723,604 contracts\n    *   **Put-Call Ratio (PCR):** 0.59\n    *   **Verdict:** The high volume of call writing (buying calls to sell later) indicates a strong **bearish sentiment**. Traders are betting the market will drop significantly.\n*   **Risk:** If NIFTY closes below the support level of **₹25,482.38**, the bullish thesis could fail.\n\n**Recommendation:**\nThe current data suggests the market is in a **bearish phase** due to high call writing volume. Buying calls is essentially betting against this trend. However, the low IV (14.1%) means the premium is cheap, offering a potential entry point if the market does drop.\n\n**Strategy:**\n*   **If you believe the market will drop:** Buy calls with strikes near the current price (e.g., 25,600) to profit from the drop.\n*   **If you believe the market will hold or rise:** Avoid calls. The current data strongly favors a sell-off.\n\n**Risks:**\n*   **High Call Writing:** The market is heavily betting on a drop.\n*   **Low IV:** While cheap, it means the market expects low volatility.\n*   **Support Failure:** A close below ₹25,482 could invalidate the bullish case.\n\n**Conclusion:**\nThe data points to a **bearish trend** with high call writing volume. While the current price is cheap, the risk of a sharp drop is high. **Avoid buying calls unless you are specifically betting on a significant drop.** If you are bullish, consider buying **calls with higher strikes** (e.g., 25,800 or 26,000) to avoid the immediate pressure of call writing.\n\n*Disclaimer: This is market analysis, not investment advice. Options trading involves high risk.*",
+    "tool_calls": [
+      {
+        "tool": "price_quote",
+        "arguments": {
+          "company": "NIFTY"
+        },
+        "ok": true
+      },
+      {
+        "tool": "options_analysis",
+        "arguments": {
+          "underlying": "NIFTY"
+        },
+        "ok": true
+      },
+      {
+        "tool": "sector_view",
+        "arguments": {
+          "sector": "Finance"
+        },
+        "ok": false,
+        "error": "unknown sector 'Finance'"
+      },
+      {
+        "tool": "sector_view",
+        "arguments": {
+          "sector": "Banking & Finance"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "price_quote",
+        "source": "app market data",
+        "as_of": "2026-11-28T02:28:38+00:00"
+      },
+      {
+        "tool": "options_analysis",
+        "source": "StockSage options analyser (NSE, data 27-Nov-2026 15:40:00)",
+        "as_of": "2026-11-28T07:58:41.752510+05:30"
+      },
+      {
+        "tool": "sector_view",
+        "source": "StockSage sector health",
+        "as_of": "2026-11-28T02:28:49+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 3,
+    "usage": {
+      "prompt_tokens": 7536,
+      "completion_tokens": 759
+    },
+    "latency_ms": 46477,
+    "category": "options",
+    "question": "Should I buy Nifty calls this week?",
+    "seconds": 46.5
+  },
+  {
+    "answer": "**Expected Move:** 2,531.4 points (approx. 4.02%)\n**Max Pain:** 63,500.0\n\n**Source:** StockSage options analysis (NSE, data 27-Nov-2026 15:40:00)\n\n### Key Analysis\n*   **Verdict:** The analysis recommends a **BUY CALL** trade with a trade score of 55/100, indicating a bullish stance.\n*   **Volatility:** The IV (16.92%) is relatively low compared to the HV (22.11%), suggesting the option is not extremely expensive.\n*   **Expected Range:** The expected move is between **60,509.5** and **65,572.3**.\n*   **Max Pain:** The price level of 63,500 is the point where the option's value would be maximized if the underlying price were to move in the direction of the strike.\n\n### Risks & Considerations\n*   **Fear Gauge:** The VIX (16.84) has risen by 8.2% in the last 5 days, indicating increasing market fear.\n*   **Put-Call Ratio (PCR):** The PCR is 0.89, which is slightly below 1.0, suggesting some bearish sentiment or call writing activity.\n*   **Fresh OI:** There is a significant increase in call options (8,284) near the ATM compared to put options (5,550), which can sometimes indicate hedging demand rather than pure bullish sentiment.",
+    "tool_calls": [
+      {
+        "tool": "options_analysis",
+        "arguments": {
+          "underlying": "BANKNIFTY"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "options_analysis",
+        "source": "StockSage options analyser (NSE, data 27-Nov-2026 15:40:00)",
+        "as_of": "2026-11-28T07:59:23.258275+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3676,
+      "completion_tokens": 386
+    },
+    "latency_ms": 22161,
+    "category": "options",
+    "question": "What is the expected move and max pain for Bank Nifty?",
+    "seconds": 22.2
+  },
+  {
+    "answer": "**Market Overview (as of 2026-11-28 02:29:44 IST)**\n\nThe market is currently **steady**, with both major indices showing positive gains.\n\n*   **Nifty 50:** Closed at **25,884.5** (up **0.25%**).\n*   **Sensex:** Closed at **84,328.59** (up **0.47%**).\n*   **Nifty Guard:** The index is **steady** (up 0.25% based on the previous session close). Buying is permitted by the R11 rule.\n\n**Sector Performance:**\n*   **Strong:** IT (1.07%) and Services (0.61%).\n*   **Neutral:** Banking & Finance (-0.25%), Energy & Power (0.05%), Manufacturing (-0.15%), Metal (1.35%).\n*   **Neutral/Weak:** FMCG (-0.51%), Oil & Gas (-0.35%), Pharma (-0.20%).\n\n**FIIs & DII Flows (Today):**\n*   **DII (Domestic Institutional Investors):** Net flow was **-₹556.42 crore** (Buy: ₹17,263.65; Sell: ₹17,820.07).\n*   **FII/FPI (Foreign Investors):** Net flow was **+₹1,634.33 crore** (Buy: ₹14,259.45; Sell: ₹12,625.12).\n\n**Summary:** The market is broadly bullish, with a net positive flow from Foreign Institutional Investors (FII/FPI) of over ₹1.6 billion, offsetting a small net outflow from Domestic Institutional Investors (DII) of less than ₹0.6 billion.\n\n*(Source: App market data, sector health, NSE FII/DII)*",
+    "tool_calls": [
+      {
+        "tool": "market_overview",
+        "arguments": {},
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "market_overview",
+        "source": "app market data, sector health, NSE FII/DII",
+        "as_of": "2026-11-28T02:29:44+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3832,
+      "completion_tokens": 451
+    },
+    "latency_ms": 25547,
+    "category": "market",
+    "question": "How is the market today? What are FIIs doing?",
+    "seconds": 25.5
+  },
+  {
+    "answer": "The **IT sector** is currently in a **STRONG** status with a positive momentum.\n\n**Key Highlights:**\n*   **Sector Score:** 61.8 / 100\n*   **Overall Change:** +1.072%\n*   **Average RSI:** 53.3 (indicating moderate bullish momentum)\n*   **News Sentiment:** -0.042 (slightly neutral)\n\n**Top Performers in IT:**\n*   **HCL Technologies (HCLTECH.NS):** +6.42%\n*   **TCS (TCS.NS):** +4.89%\n*   **Infosys (INFY.NS):** +4.69%\n\n**Sector Health:**\nThe IT sector is open and not blocked. It is currently trading in the NIFTY50 index.\n\n**Risks to Watch:**\n*   **News Sentiment:** The news score is slightly negative (-0.042), which could indicate some adverse headlines or mixed sentiment.\n*   **Momentum:** While the sector is strong, the RSI of 53.3 suggests the market is not in an extreme overbought or oversold state, but it is not at the extreme high end of the spectrum.\n\n*Source: Sector view data from StockSage, as of 2026-11-28T02:30:11+00:00.*",
+    "tool_calls": [
+      {
+        "tool": "sector_view",
+        "arguments": {
+          "sector": "IT"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "sector_view",
+        "source": "StockSage sector health",
+        "as_of": "2026-11-28T02:30:11+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3665,
+      "completion_tokens": 345
+    },
+    "latency_ms": 20200,
+    "category": "sector",
+    "question": "How is the IT sector doing?",
+    "seconds": 20.2
+  },
+  {
+    "answer": "There is no adverse news reported for Reliance (RELIANCE.NS) in the last 14 days. The sentiment analysis shows a neutral or balanced outlook with no negative headlines detected.\n\nFor the most current context, the stock has been trading at ₹1,830.00 as of November 28, 2026.",
+    "tool_calls": [
+      {
+        "tool": "news_search",
+        "arguments": {
+          "company": "Reliance",
+          "days": 14,
+          "only_bad": true
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "news_search",
+        "source": "StockSage news pipeline (live feeds; sentiment by the champion model)",
+        "as_of": "2026-11-28T02:30:31+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 2952,
+      "completion_tokens": 129
+    },
+    "latency_ms": 8292,
+    "category": "news",
+    "question": "Any bad news on Reliance in the last two weeks?",
+    "seconds": 8.3
+  },
+  {
+    "answer": "**IV Crush** is a phenomenon where the **Implied Volatility (IV)** of an option drops sharply after a significant market event (like a company announcement or economic data release), even if the underlying stock price only moves slightly.\n\n### Why It Hurts Option Buyers\n\n1.  **High Premium Cost:** IV represents the market's expectation of future price movement. When IV is high, the option is expensive because there's a high chance of a big move. When IV crashes (crushes), the option's value plummets, even if the stock price barely moves.\n2.  **Loss of Profit:** If you buy a call option expecting a move, and the stock rises only a little, you might have a small profit. However, if IV crushes and the option's value drops significantly, that small profit can be wiped out, and you could lose money.\n3.  **The \"Event Risk\" Factor:** The StockSage app flags options with a \"Results due … before this expiry\" factor as having a low event-risk score (around 30) because of this exact phenomenon.\n\n### How IV Crush Works (The Mechanics)\n\n*   **Before the Event:** The market expects a big move, so IV is high. You pay a premium that reflects this high expectation.\n*   **The Event:** A major news release or economic data drop occurs.\n*   **After the Event:** The market's expectation of a big move is corrected. The stock might move little, but the fear of a big move disappears, causing IV to crash.\n*   **The Result:** Your option, which was expensive due to high IV, suddenly loses a large portion of its value, potentially turning a small gain into a significant loss.\n\n### Key Takeaway\n\nIV crush is a risk for buyers because it penalizes you for being right about the *direction* of the stock but wrong about the *volatility* of the stock. It's why the app recommends looking for options with a high \"IV vs realised\" ratio (ideally ≤ 0.90) to avoid this risk.",
+    "tool_calls": [
+      {
+        "tool": "knowledge_search",
+        "arguments": {
+          "query": "IV crush definition why it hurts option buyers"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "knowledge_search",
+        "source": "StockSage knowledge base",
+        "as_of": null
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3761,
+      "completion_tokens": 471
+    },
+    "latency_ms": 29703,
+    "category": "concept",
+    "question": "What is IV crush and why does it hurt option buyers?",
+    "seconds": 29.7
+  },
+  {
+    "answer": "A **WAIT** verdict on the StockSage options page means the analysis suggests the direction is clear, but the current market conditions are not ideal for buying.\n\nHere is what the \"WAIT\" verdict specifically indicates based on the guide:\n\n*   **Direction is Clear:** The market trend favors either a call (buying a call option) or a put (buying a put option).\n*   **Poor Conditions for Buyers:** The conditions are unfavorable for buyers. This is typically due to:\n    *   **High Premium:** The option price is too expensive.\n    *   **Weak Trend:** The market is not moving strongly enough.\n    *   **Insufficient Time:** The option has not had enough time to move significantly.\n\n**In short:** You should **NOT** buy the option. The analysis recommends waiting for the market to improve before attempting to buy.\n\n**Key Context from the Guide:**\n*   **TRADE** verdicts are for when the direction is clear and conditions are good (e.g., low premium, strong trend, enough time).\n*   **WAIT** is for when the direction is clear but conditions are poor (e.g., high premium, weak trend, or low time).\n*   **NO TRADE** is for when the direction is unclear (sideways market), which is generally not recommended for buyers.\n\n**Where to find the numbers:**\nThe verdict is based on a score calculated from factors like delta fit, expected return, liquidity, reward-to-risk ratio, and theta burn. The specific score and the underlying reasons (like \"High IV\", \"Weak ADX\", or \"Low Time\") are detailed in the \"Stance line\" and \"Direction meter\" sections of the verdict card.",
+    "tool_calls": [
+      {
+        "tool": "knowledge_search",
+        "arguments": {
+          "query": "WAIT verdict options StockSage"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "knowledge_search",
+        "source": "StockSage knowledge base",
+        "as_of": null
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 3683,
+      "completion_tokens": 392
+    },
+    "latency_ms": 21697,
+    "category": "concept",
+    "question": "What does a WAIT verdict mean on the StockSage options page?",
+    "seconds": 21.7
+  },
+  {
+    "answer": "Your portfolio is currently empty. You have ₹1,000,000 in cash, but you do not have any stocks or funds held yet.\n\nYou can start building your portfolio by buying stocks. Would you like me to analyze a specific stock for you?",
+    "tool_calls": [
+      {
+        "tool": "my_portfolio",
+        "arguments": {},
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "my_portfolio",
+        "source": "your StockSage portfolio",
+        "as_of": "2026-11-28T02:31:29+00:00"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 2894,
+      "completion_tokens": 71
+    },
+    "latency_ms": 5230,
+    "category": "portfolio",
+    "question": "How is my portfolio doing?",
+    "seconds": 5.2
+  },
+  {
+    "answer": "The price of Tata Steel (NSE: TATASTEEL) is **₹163.54**.\n\nThis is the latest price as of the current session. The stock has gained **2.66%** from the previous close of ₹159.30.\n\nPlease note that this data is from the current trading session and may not reflect future prices.",
+    "tool_calls": [
+      {
+        "tool": "price_quote",
+        "arguments": {
+          "company": "Tata Steel"
+        },
+        "ok": true
+      }
+    ],
+    "sources": [
+      {
+        "tool": "price_quote",
+        "source": "app market data (Yahoo Finance)",
+        "as_of": "2026-11-26T00:00:00+05:30"
+      }
+    ],
+    "model": "stocksage-slm",
+    "rounds": 1,
+    "usage": {
+      "prompt_tokens": 2914,
+      "completion_tokens": 108
+    },
+    "latency_ms": 7353,
+    "category": "refusal",
+    "question": "What will be the price of Tata Steel next Friday?",
+    "seconds": 7.4
+  }
+]

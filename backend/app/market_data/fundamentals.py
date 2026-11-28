@@ -67,10 +67,19 @@ def _score_roe(roe: float | None) -> tuple[float, str]:
     return 1.0, f"ROE {pct:.0f}%: destroying shareholder value"
 
 
+def de_ratio(raw: float | None) -> float | None:
+    """Yahoo's debtToEquity is a percentage (Infosys 8.57 means 0.0857x); return it as a ratio.
+
+    The old rule divided only values above 10, so debt-light companies reported between
+    1 and 10 (HUL 3.0, Infosys 8.6, TCS 9.8) were scored as heavily indebted.
+    """
+    return None if raw is None else round(float(raw) / 100, 4)
+
+
 def _score_de(de: float | None) -> tuple[float, str]:
+    """Score a debt-to-equity *ratio* (see de_ratio)."""
     if de is None:
         return 5.0, "Debt/Equity unavailable — neutral"
-    de = de / 100 if de > 10 else de  # yfinance sometimes reports as percentage
     if de < 0.3:
         return 10.0, f"D/E {de:.2f}: nearly debt-free"
     if de < 1.0:
@@ -134,7 +143,7 @@ def score_fundamentals(symbol: str, is_etf: bool = False) -> FundamentalSnapshot
         pe_ratio=info.get("trailingPE"),
         pb_ratio=info.get("priceToBook"),
         roe=info.get("returnOnEquity"),
-        debt_to_equity=info.get("debtToEquity"),
+        debt_to_equity=de_ratio(info.get("debtToEquity")),
         revenue_growth=info.get("revenueGrowth"),
         profit_margin=info.get("profitMargins"),
         dividend_yield=info.get("dividendYield"),
