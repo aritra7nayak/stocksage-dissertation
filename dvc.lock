@@ -142,9 +142,9 @@ stages:
       size: 20966
     - path: data/assistant/snapshots
       hash: md5
-      md5: cf6e851f4e4f97cf1b569a062b5e5299.dir
-      size: 911178
-      nfiles: 1
+      md5: f9f682c7073b3cd408eb801888373b3b.dir
+      size: 1857244
+      nfiles: 2
     - path: research/assistant_data.py
       hash: md5
       md5: e3fbb1e4af4369e635d3d004d5bca1d4
@@ -159,10 +159,10 @@ stages:
     outs:
     - path: data/assistant/sft
       hash: md5
-      md5: 49cfaf35cd5b629de75b71920c29642c.dir
-      size: 4956201
+      md5: 908de2ce74ad2b68e195dc8e74075c77.dir
+      size: 9968868
       nfiles: 4
     - path: reports/assistant_data_stats.json
       hash: md5
-      md5: 6fd2cbd64f08403d0e969642c009543f
-      size: 2716
+      md5: 638127dbf5fa82cebc7f77b826dc6b0b
+      size: 2798
