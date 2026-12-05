@@ -89,7 +89,7 @@ postgres-data/
 Thumbs.db
 desktop.ini
 
-# ─── Claude Code ──────────────────────────────────────────────────────
+# ─── Local editor/assistant settings ──────────────────────────────────
 .claude/settings.local.json
 
 # ─── Android app (mobile/) ────────────────────────────────────────────
