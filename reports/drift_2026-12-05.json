@@ -1,0 +1,67 @@
+{
+  "champion": "deberta-sentiment@v2:e465cb181430",
+  "n_reference": 4348,
+  "n_current": 1304,
+  "n_reference_champion": 475,
+  "n_current_champion": 1304,
+  "overall": "stable",
+  "checks": {
+    "prediction.label_mix": {
+      "psi": 0.0352,
+      "status": "stable",
+      "ref_share": {
+        "NEGATIVE": 0.2042,
+        "NEUTRAL": 0.6021,
+        "POSITIVE": 0.1937
+      },
+      "cur_share": {
+        "NEGATIVE": 0.148,
+        "NEUTRAL": 0.5966,
+        "POSITIVE": 0.2554
+      }
+    },
+    "prediction.score": {
+      "psi": 0.0838,
+      "status": "stable"
+    },
+    "prediction.confidence": {
+      "psi": 0.0323,
+      "status": "stable",
+      "ref_mean": 0.919,
+      "cur_mean": 0.9296
+    },
+    "data.headline_length": {
+      "psi": 0.0133,
+      "status": "stable"
+    },
+    "data.source_mix": {
+      "psi": 0.0172,
+      "status": "stable"
+    },
+    "data.linked_share": {
+      "psi": 0.0013,
+      "status": "stable",
+      "ref_share": 0.3388,
+      "cur_share": 0.3221
+    },
+    "data.unseen_words": {
+      "value": 0.0853,
+      "reference_rate": 0.1387,
+      "ratio": 0.615,
+      "status": "stable"
+    }
+  },
+  "generated_at": "2026-12-05T03:09:23+00:00",
+  "reference": {
+    "start": "2026-11-01T00:00:00+05:30",
+    "end": "2026-11-29T00:00:00+05:30"
+  },
+  "current": {
+    "start": "2026-11-29T00:00:00+05:30",
+    "end": "2026-12-06T00:00:00+05:30"
+  },
+  "thresholds": {
+    "stable": 0.1,
+    "moderate": 0.25
+  }
+}
